@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - FitLife Gym</title>
+    <meta name="description" content="Shop premium fitness supplements and products from FitLife Gym. We offer high-quality protein, pre-workout, and more.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="shop-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Toast Container for Notifications -->
+    <div id="toast-container" class="toast-container"></div>
+    
+      <!-- Header / Navigation -->
+<header class="header">
+    <div class="container">
+        <div class="logo">
+            <a href="index.html#home">
+                <span class="logo-text">FitLife</span>
+            </a>
+        </div>
+
+        <nav class="desktop-nav">
+            <div class="nav-item dropdown">
+                <a href="index.html#home" class="nav-link">
+                    Home <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="dropdown-menu">
+                    <a href="index.html#features" class="dropdown-item">Features</a>
+                </div>
+            </div>
+
+            <div class="nav-item dropdown">
+                <a href="about.html" class="nav-link">
+                    About <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="dropdown-menu">
+                    <a href="about.html#our-story" class="dropdown-item">Our Story</a>
+                    <a href="about.html#our-team" class="dropdown-item">Our Team</a>
+                </div>
+            </div>
+
+            <a href="shop.html" class="nav-link">Shop</a>
+            <a href="programs.html" class="nav-link">Programmes</a>
+            <a href="index.html#classes" class="nav-link">Classes</a>
+            <a href="index.html#testimonials" class="nav-link">Testimonials</a>
+            <a href="faq.html" class="nav-link">FAQ</a>
+            <a href="index.html#waitlist" class="nav-link waitlist-btn">Join Waitlist</a>
+
+        </nav>
+    </div>
+</header>
+
+    <!-- Shop Hero Section -->
+    <section class="shop-hero">
+        <div class="container">
+            <div class="shop-hero-content">
+                <h1>Premium Supplements For Your Fitness Journey</h1>
+                <p>We've carefully selected the highest quality supplements to help you achieve your fitness goals faster.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Shop Section -->
+    <section class="shop-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="tag">Shop</span>
+                <h2>Browse Our Products</h2>
+                <p>Premium supplements designed to help you reach your fitness goals</p>
+            </div>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="protein">Protein</button>
+                <button class="filter-btn" data-filter="performance">Performance</button>
+                <button class="filter-btn" data-filter="energy">Energy</button>
+                <button class="filter-btn" data-filter="recovery">Recovery</button>
+                <button class="filter-btn" data-filter="health">Health</button>
+            </div>
+            
+            <div class="products-grid" id="products-grid">
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="tag">Benefits</span>
+                <h2>Why Choose Our Products</h2>
+                <p>We adhere to the highest standards to ensure you get the best quality supplements</p>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Quality Guaranteed</h3>
+                    <p>All our products undergo rigorous testing to ensure quality and efficacy.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Science-Backed</h3>
+                    <p>Formulated based on the latest scientific research in nutrition and exercise.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Clean Ingredients</h3>
+                    <p>No artificial fillers or harmful additives. Just clean, effective ingredients.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Fast Shipping</h3>
+                    <p>We process all orders within 24 hours for quick delivery to your doorstep.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Cart Button -->
+    <button id="cart-toggle" class="cart-toggle">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cart-count" class="cart-count">0</span>
+    </button>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Your Cart</h2>
+            
+            <div id="cart-items" class="cart-items">
+            </div>
+            
+            <div class="cart-summary">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total-amount">£0.00</span>
+                </div>
+                <button id="checkout-btn" class="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Checkout</h2>
+            
+            <form id="checkout-form" class="checkout-form">
+                <div class="form-group">
+                    <label for="customer-name">Full Name</label>
+                    <input type="text" id="customer-name" name="customerName" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="customer-email">Email Address</label>
+                    <input type="email" id="customer-email" name="customerEmail" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="customer-address">Shipping Address</label>
+                    <textarea id="customer-address" name="customerAddress" rows="3" required></textarea>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="customer-city">City</label>
+                        <input type="text" id="customer-city" name="customerCity" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="customer-zip">Postal Code</label>
+                        <input type="text" id="customer-zip" name="customerZip" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="payment-method">Payment Method</label>
+                    <select id="payment-method" name="paymentMethod" required>
+                        <option value="" disabled selected>Select payment method</option>
+                        <option value="credit-card">Credit Card</option>
+                        <option value="paypal">PayPal</option>
+                    </select>
+                </div>
+                
+                <div id="credit-card-fields" class="payment-fields hidden">
+                    <div class="form-group">
+                        <label for="card-number">Card Number</label>
+                        <input type="tel" id="card-number" name="cardNumber" placeholder="1234 5678 9012 3456" pattern="[0-9\s]{13,19}" maxlength="19" inputmode="numeric">
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="card-expiry">Expiry Date</label>
+                            <input type="text" id="card-expiry" name="cardExpiry" placeholder="MM/YY">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="card-cvv">CVV</label>
+                            <input type="text" id="card-cvv" name="cardCvv" placeholder="123" pattern="\d*" inputmode="numeric" maxlength="4" required>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="paypal-fields" class="payment-fields hidden">
+                    <div class="form-group">
+                        <label for="paypal-email">PayPal Email</label>
+                        <input type="email" id="paypal-email" name="paypalEmail" placeholder="your@email.com">
+                    </div>
+                </div>
+                
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+                    <div id="order-items">
+                    </div>
+                    <div class="order-total">
+                        <span>Total:</span>
+                        <span id="order-total-amount">£0.00</span>
+                    </div>
+                </div>
+                
+                <button type="submit" class="place-order-btn">Place Order</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="confirmation-modal" class="modal">
+        <div class="modal-content">
+            <div class="confirmation-content">
+                <div class="confirmation-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h2>Order Confirmed!</h2>
+                <p>Thank you for your purchase. Your order has been successfully placed.</p>
+                <p>Order #: <span id="order-number">#123456</span></p>
+                <p>We've sent a confirmation email to <span id="confirmation-email">your@email.com</span></p>
+                <button id="continue-shopping-btn" class="continue-btn">Continue Shopping</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="/" class="footer-logo">
+                        <span>FitLife</span>
+                    </a>
+                    <p class="footer-description">
+                        Transforming lives through fitness with expert guidance and cutting-edge technology.
+                    </p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="#classes">Classes</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#waitlist">Join Waitlist</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Programmes</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Personal Training</a></li>
+                        <li><a href="#">Group Classes</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Ulster University, Belfast</li>
+                        <li><i class="fas fa-phone"></i> +44 7360444898</li>
+                        <li><i class="fas fa-envelope"></i> info@fitlifegym.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> FitLife. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Theme Toggle Button -->
+    <button id="theme-toggle" class="theme-toggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Cookie Banner -->
+    <div id="cookie-banner" class="cookie-banner hidden">
+        <p>We use cookies to enhance your experience. You can accept or reject our use of cookies.</p>
+        <div class="cookie-buttons">
+          <button id="accept-cookies">Accept</button>
+          <button id="reject-cookies">Reject</button>
+        </div>
+      </div>
+
+    <script src="script.js"></script>
+    <script src="shop-script.js"></script>
+    <script src="global.js"></script>
+      
+</body>
+</html>

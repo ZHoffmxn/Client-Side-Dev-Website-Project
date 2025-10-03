@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programmes - FitLife Gym</title>
+    <meta name="description" content="Explore our fitness programmes at FitLife Gym. We offer beginner to advanced training for all fitness levels.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="programs-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="toast-container" class="toast-container"></div>
+    
+    <!-- Theme Toggle Button -->
+    <button id="theme-toggle" class="theme-toggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+      <!-- Header / Navigation -->
+<header class="header">
+    <div class="container">
+        <div class="logo">
+            <a href="index.html#home">
+                <span class="logo-text">FitLife</span>
+            </a>
+        </div>
+
+        <nav class="desktop-nav">
+            <div class="nav-item dropdown">
+                <a href="index.html#home" class="nav-link">
+                    Home <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="dropdown-menu">
+                    <a href="index.html#features" class="dropdown-item">Features</a>
+                </div>
+            </div>
+
+            <div class="nav-item dropdown">
+                <a href="about.html" class="nav-link">
+                    About <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="dropdown-menu">
+                    <a href="about.html#our-story" class="dropdown-item">Our Story</a>
+                    <a href="about.html#our-team" class="dropdown-item">Our Team</a>
+                </div>
+            </div>
+
+            <a href="shop.html" class="nav-link">Shop</a>
+            <a href="programs.html" class="nav-link">Programmes</a>
+            <a href="index.html#classes" class="nav-link">Classes</a>
+            <a href="index.html#testimonials" class="nav-link">Testimonials</a>
+            <a href="faq.html" class="nav-link">FAQ</a>
+            <a href="index.html#waitlist" class="nav-link waitlist-btn">Join Waitlist</a>
+
+        </nav>
+    </div>
+</header>
+
+    <!-- Programmes Hero Section -->
+    <section class="programs-hero">
+        <div class="container">
+            <div class="programs-hero-content">
+                <h1>Fitness Programmes For Every Level</h1>
+                <p>Find the perfect programme that matches your experience, goals, and lifestyle.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programmes Section -->
+    <section class="programs-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="tag">Programmes</span>
+                <h2>Training Plans That Get Results</h2>
+                <div class="section-subtitle">Our expert-designed programmes suit all fitness levels and goals</div>
+            </div>
+            
+            <div class="programs-tabs">
+                <button class="program-tab active" data-tab="beginner">Beginner</button>
+                <button class="program-tab" data-tab="intermediate">Intermediate</button>
+                <button class="program-tab" data-tab="advanced">Advanced</button>
+            </div>
+            
+            <div class="programs-content">
+                <div class="program-content active" id="beginner">
+                    <div class="program-card">
+                        <div class="program-header">
+                            <h3>Starter Fitness</h3>
+                            <span class="program-duration">8 Weeks</span>
+                        </div>
+                        <p>Perfect for those new to fitness. Focus on building foundational strength and establishing healthy habits.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> 3 workouts per week</li>
+                            <li><i class="fas fa-check"></i> Basic nutrition guidance</li>
+                            <li><i class="fas fa-check"></i> Video tutorials for all exercises</li>
+                            <li><i class="fas fa-check"></i> Email support from coaches</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="program-card">
+                        <div class="program-header">
+                            <h3>Body Weight Basics</h3>
+                            <span class="program-duration">6 Weeks</span>
+                        </div>
+                        <p>Build strength using just your body weight. Great for those with limited access to equipment.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> 4 workouts per week</li>
+                            <li><i class="fas fa-check"></i> No equipment needed</li>
+                            <li><i class="fas fa-check"></i> Progress tracking tools</li>
+                            <li><i class="fas fa-check"></i> Community support group</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="program-content" id="intermediate">
+                    <div class="program-card">
+                        <div class="program-header">
+                            <h3>Strength & Conditioning</h3>
+                            <span class="program-duration">10 Weeks</span>
+                        </div>
+                        <p>Build upon your foundation with this comprehensive programme designed to increase strength and improve conditioning.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> 4-5 workouts per week</li>
+                            <li><i class="fas fa-check"></i> Personalized nutrition plan</li>
+                            <li><i class="fas fa-check"></i> Weekly coach check-ins</li>
+                            <li><i class="fas fa-check"></i> Access to member forums</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="program-card">
+                        <div class="program-header">
+                            <h3>Hybrid Training</h3>
+                            <span class="program-duration">12 Weeks</span>
+                        </div>
+                        <p>Combine strength training with cardio for optimal results. Great for those looking to improve overall fitness.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> 5 workouts per week</li>
+                            <li><i class="fas fa-check"></i> Customized workout splits</li>
+                            <li><i class="fas fa-check"></i> Supplement recommendations</li>
+                            <li><i class="fas fa-check"></i> Monthly assessments</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="program-content" id="advanced">
+                    <div class="program-card">
+                        <div class="program-header">
+                            <h3>Elite Performance</h3>
+                            <span class="program-duration">16 Weeks</span>
+                        </div>
+                        <p>Push your limits with this advanced programme designed for those with significant training experience.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> 5-6 workouts per week</li>
+                            <li><i class="fas fa-check"></i> Advanced periodization</li>
+                            <li><i class="fas fa-check"></i> 1-on-1 coaching sessions</li>
+                            <li><i class="fas fa-check"></i> Elite athlete community</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="program-card">
+                        <div class="program-header">
+                            <h3>Competitive Athlete</h3>
+                            <span class="program-duration">20 Weeks</span>
+                        </div>
+                        <p>Specialized training for competitive athletes focusing on sport-specific performance enhancement.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> Custom training schedule</li>
+                            <li><i class="fas fa-check"></i> Recovery protocols</li>
+                            <li><i class="fas fa-check"></i> Performance analytics</li>
+                            <li><i class="fas fa-check"></i> Competition preparation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="programs-testimonials">
+        <div class="container">
+            <div class="section-header center">
+                <span class="tag">Success Stories</span>
+                <h2>What Our Members Are Saying</h2>
+                <div class="section-subtitle">Real results from real people who followed our programmes</div>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-image">
+                        <img src="WebsiteImages/Image15.jpg" alt="John D.">
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"I've tried many fitness programmes over the years, but the Starter Fitness program truly changed my life. I lost 25 pounds in 8 weeks and feel better than ever!"</p>
+                        <div class="testimonial-author">
+                            <h4>John D.</h4>
+                            <span>Beginner Program</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-image">
+                        <img src="WebsiteImages/Image16.jpg" alt="Sarah M.">
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"The Strength & Conditioning program gave me the structure and accountability I needed. I've gained significant muscle and improved my endurance dramatically."</p>
+                        <div class="testimonial-author">
+                            <h4>Sarah M.</h4>
+                            <span>Intermediate Program</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-image">
+                        <img src="WebsiteImages/Image17.jpg" alt="Michael T.">
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"As a former university athlete, I was looking for something to push me. The Elite Performance program absolutely delivered. My strength metrics improved by 30%!"</p>
+                        <div class="testimonial-author">
+                            <h4>Michael T.</h4>
+                            <span>Advanced Program</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="programs-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Your Fitness Journey?</h2>
+                <p>Choose the program that's right for you and begin your transformation today.</p>
+            </div>
+        </div>
+    </section>
+
+     <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="/" class="footer-logo">
+                        <span>FitLife</span>
+                    </a>
+                    <p class="footer-description">
+                        Transforming lives through fitness with expert guidance and cutting-edge technology.
+                    </p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="#classes">Classes</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#waitlist">Join Waitlist</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Programs</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Personal Training</a></li>
+                        <li><a href="#">Group Classes</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Ulster University, Belfast</li>
+                        <li><i class="fas fa-phone"></i> +44 7360444898</li>
+                        <li><i class="fas fa-envelope"></i> info@fitlifegym.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> FitLife. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="programs-script.js"></script>
+    <script src="global.js"></script>
+</body>
+</html>

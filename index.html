@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitLife Gym - Your Path to Fitness</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Toast Container for Notifications -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Theme Toggle Button -->
+    <button id="theme-toggle" class="theme-toggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html#home">
+                    <span class="logo-text">FitLife</span>
+                </a>
+            </div>
+
+            <nav class="desktop-nav">
+                <div class="nav-item dropdown">
+                    <a href="index.html#home" class="nav-link">
+                        Home <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="index.html#features" class="dropdown-item">Features</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="about.html" class="nav-link">
+                        About <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="about.html#our-story" class="dropdown-item">Our Story</a>
+                        <a href="about.html#our-team" class="dropdown-item">Our Team</a>
+                    </div>
+                </div>
+
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="programs.html" class="nav-link">Programmes</a>
+                <a href="index.html#classes" class="nav-link">Classes</a>
+                <a href="index.html#testimonials" class="nav-link">Testimonials</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="index.html#waitlist" class="nav-link waitlist-btn">Join Waitlist</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Carousel -->
+    <section id="home" class="hero-section">
+        <div id="hero-carousel" class="carousel">
+            <div class="carousel-slide active">
+                <img src="WebsiteImages/Image1.jpg" alt="Barbell being lifted">
+                <div class="overlay"></div>
+            </div>
+            <div class="carousel-slide">
+                <img src="WebsiteImages/Image2.jpg" alt="Fitness class">
+                <div class="overlay"></div>
+            </div>
+            <div class="carousel-slide">
+                <img src="WebsiteImages/Image3.jpg" alt="Person lifting weights">
+                <div class="overlay"></div>
+            </div>
+        </div>
+        
+        <div class="carousel-controls">
+            <button class="carousel-dot active" data-slide="0"></button>
+            <button class="carousel-dot" data-slide="1"></button>
+            <button class="carousel-dot" data-slide="2"></button>
+        </div>
+        
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Transform Your <span class="accent">Fitness</span> Journey</h1>
+                <p>Join our exclusive community and be the first to experience our revolutionary fitness programme designed to help you achieve your health goals.</p>
+                
+                <div class="mini-form">
+                    <h3>Join our Waitlist</h3>
+                    <form id="mini-waitlist-form" class="waitlist-mini-form">
+                        <div class="form-row">
+                            <input type="email" name="email" placeholder="Your email address" required>
+                            <button type="submit">Get Early Access</button>
+                        </div>
+                        <p class="form-note">Be among the first to experience our new fitness programme.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="tag">Features</span>
+                <h2>Everything You Need to Succeed</h2>
+                <p>Our programme combines cutting-edge technology with expert fitness guidance to create a personalized experience that adapts to your goals.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Personalized Workouts</h3>
+                    <p>Custom workout plans that adapt to your progress, goals, and available equipment.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Real-time Progress Tracking</h3>
+                    <p>Monitor your fitness journey with detailed feedback and progress updates from our coaching team.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Community Support</h3>
+                    <p>Connect with like-minded individuals who share your passion for fitness and health.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>HD Video Tutorials</h3>
+                    <p>Access to hundreds of professional instructional videos to ensure proper form for users to view prior to the planned workout.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>Nutrition Planning</h3>
+                    <p>Customized meal recommendations based on your fitness goals and dietary preferences drawn up by one of our expert coaches.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Smart Scheduling</h3>
+                    <p>Automated workout and class scheduling that adapts to your availability and energy levels.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+      
+    <!-- Classes Section -->
+    <section id="classes" class="classes-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="tag">Classes</span>
+                <h2>Explore Our Fitness Classes</h2>
+                <p>Find the perfect workout that matches your fitness level and goals.</p>
+            </div>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Classes</button>
+                <button class="filter-btn" data-filter="cardio">Cardio</button>
+                <button class="filter-btn" data-filter="strength">Strength</button>
+                <button class="filter-btn" data-filter="yoga">Yoga</button>
+                <button class="filter-btn" data-filter="hiit">HIIT</button>
+            </div>
+            
+            <div class="classes-grid">
+                <div class="class-card" data-category="hiit" data-class-id="1">
+                    <img src="WebsiteImages/Image4.jpg" alt="Gym equipment">
+                    <div class="class-content">
+                        <div class="class-header">
+                            <span class="class-tag red">HIIT</span>
+                            <span class="class-duration"><i class="fas fa-clock"></i> 45 min</span>
+                        </div>
+                        <h3>Power HIIT Fusion</h3>
+                        <p>High-intensity interval training designed to maximize calorie burn and improve cardio endurance.</p>
+                        <button class="book-class-btn">Book Class</button>
+                    </div>
+                </div>
+                
+                <div class="class-card" data-category="strength" data-class-id="2">
+                    <img src="WebsiteImages/Image5.jpg" alt="Strength Training Class">
+                    <div class="class-content">
+                        <div class="class-header">
+                            <span class="class-tag blue">Strength</span>
+                            <span class="class-duration"><i class="fas fa-clock"></i> 60 min</span>
+                        </div>
+                        <h3>Ultimate Strength Training</h3>
+                        <p>Build muscle and improve overall body strength with our expert-guided strength training sessions.</p>
+                        <button class="book-class-btn">Book Class</button>
+                    </div>
+                </div>
+                
+                <div class="class-card" data-category="yoga" data-class-id="3">
+                    <img src="WebsiteImages/Image6.jpg" alt="Yoga Class">
+                    <div class="class-content">
+                        <div class="class-header">
+                            <span class="class-tag green">Yoga</span>
+                            <span class="class-duration"><i class="fas fa-clock"></i> 55 min</span>
+                        </div>
+                        <h3>Mind & Body Yoga</h3>
+                        <p>Find balance, improve flexibility and reduce stress with our holistic yoga sessions.</p>
+                        <button class="book-class-btn">Book Class</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="view-all">
+                <a href="#" class="view-all-link">View All Classes <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="tag">Testimonials</span>
+                <h2>What Our Members Say</h2>
+                <p>Hear from our community of fitness enthusiasts who have transformed their lives.</p>
+            </div>
+            
+            <div class="testimonials-container">
+                <div class="testimonial-slider">
+                    <div class="testimonial-slide active">
+                        <div class="testimonial-card">
+                            <div class="testimonial-image">
+                                <img src="WebsiteImages/Image7.jpg" alt="Sarah J.">
+                            </div>
+                            <div class="testimonial-content">
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="testimonial-text">"The personalized workout plans have been a game-changer for me. I've seen more progress in 3 months than I did in a year at my old gym!"</p>
+                                <div class="testimonial-author">
+                                    <h4>Sarah J.</h4>
+                                    <p>Member since 2021</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-image">
+                                <img src="WebsiteImages/Image8.jpg" alt="David K.">
+                            </div>
+                            <div class="testimonial-content">
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <p class="testimonial-text">"The community aspect is what keeps me motivated. Everyone is so supportive, and the trainers push you just the right amount to see results."</p>
+                                <div class="testimonial-author">
+                                    <h4>David K.</h4>
+                                    <p>Member since 2022</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-image">
+                                <img src="WebsiteImages/Image9.jpg" alt="Michelle T.">
+                            </div>
+                            <div class="testimonial-content">
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="testimonial-text">"As a busy professional, the flexibility of the programme has been incredible. I can work out on my schedule, and the nutrition guidance has helped me make better choices."</p>
+                                <div class="testimonial-author">
+                                    <h4>Michelle T.</h4>
+                                    <p>Member since 2020</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-controls">
+                    <button id="prev-testimonial" class="testimonial-control-btn"><i class="fas fa-arrow-left"></i></button>
+                    <div class="testimonial-dots">
+                        <button class="testimonial-dot active" data-slide="0"></button>
+                        <button class="testimonial-dot" data-slide="1"></button>
+                        <button class="testimonial-dot" data-slide="2"></button>
+                    </div>
+                    <button id="next-testimonial" class="testimonial-control-btn"><i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Waitlist Section -->
+    <section id="waitlist" class="waitlist-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="tag">Join Us</span>
+                <h2>Be Among the First</h2>
+                <p>Sign up for our waitlist to get early access to our programme and exclusive launch offers.</p>
+            </div>
+            
+            <div class="waitlist-form-container">
+                <form id="waitlist-form" class="waitlist-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="first-name">First Name</label>
+                            <input type="text" id="first-name" name="firstName" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="last-name">Last Name</label>
+                            <input type="text" id="last-name" name="lastName" required>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="fitness-goals">Your Fitness Goals</label>
+                            <select id="fitness-goals" name="fitnessGoals" required>
+                                <option value="" disabled selected>Select your primary goal</option>
+                                <option value="weight-loss">Weight Loss</option>
+                                <option value="muscle-gain">Muscle Gain</option>
+                                <option value="endurance">Improve Endurance</option>
+                                <option value="flexibility">Increase Flexibility</option>
+                                <option value="overall-health">Overall Health</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-submit">
+                        <button type="submit" id="waitlist-submit-btn" class="waitlist-submit-btn">Join the Waitlist</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="/" class="footer-logo">
+                        <span>FitLife</span>
+                    </a>
+                    <p class="footer-description">
+                        Transforming lives through fitness with expert guidance and cutting-edge technology.
+                    </p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="#classes">Classes</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#waitlist">Join Waitlist</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Programmes</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Personal Training</a></li>
+                        <li><a href="#">Group Classes</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Ulster University, Belfast</li>
+                        <li><i class="fas fa-phone"></i> +44 7360444898</li>
+                        <li><i class="fas fa-envelope"></i> info@fitlifegym.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> FitLife. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="global.js"></script>
+
+    <!-- Cookie Banner -->
+    <div id="cookie-banner" class="cookie-banner hidden">
+      <p>We use cookies to enhance your experience. You can accept or reject our use of cookies.</p>
+      <div class="cookie-buttons">
+        <button id="accept-cookies">Accept</button>
+        <button id="reject-cookies">Reject</button>
+      </div>
+    </div>
+      
+</body>
+</html>
