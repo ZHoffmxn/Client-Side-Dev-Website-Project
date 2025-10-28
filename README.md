@@ -1,0 +1,3 @@
+This project was completed as a part of my Client-Side Development module during Year 1 of my studies at Ulster University Belfast. It is a website for a hypothetical gym constructed to allow for users to purchase supplements, provide relevant information to new customers
+regarding the gym, book classes, purchase memberships, contact personal trainers, among other features. UI and UX elements were carefully considered to make the website easily navigable and easy to understand for the end user. The code includes the ability to store cookies,
+store and manage spaces available for gym classes and sign users up to a mailing list if they wish to do so.
